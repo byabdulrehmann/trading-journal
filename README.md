@@ -1,7 +1,7 @@
 # Trading Journal
 
 A private, local-first trading journal and performance platform for MetaTrader 5 traders.
-Jarvis gathers every trade into one record (MT5 sync, file import or manual entry), computes
+Tradis gathers every trade into one record (MT5 sync, file import or manual entry), computes
 honest statistics from it, and gives the trader the tools to review, plan and improve:
 analytics, a P&L calendar, playbooks, a notebook, backtesting, trade replay, prop-challenge
 tracking, a market-context scorecard, an economic calendar that fills itself with the week's
@@ -117,9 +117,9 @@ read or change another user's data.
 
 ## Disclaimer
 
-Jarvis is a journaling and education tool. It does not place trades and does not provide
+Tradis is a journaling and education tool. It does not place trades and does not provide
 financial, investment or psychological advice.
 
 ---
 
-© Abdul Rehman. All rights reserved. No licence is granted to use, copy or modify Jarvis.
+© Abdul Rehman. All rights reserved. No licence is granted to use, copy or modify Tradis.
