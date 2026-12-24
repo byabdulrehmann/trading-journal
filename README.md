@@ -19,9 +19,9 @@ trader's own free Gemini or Groq key.
 | ![Trades](screenshots/journal.webp) | ![Trade details](screenshots/trade-drawer.webp) |
 | ![Reports](screenshots/reports-overview.webp) | ![Pattern detection](screenshots/patterns.webp) |
 | ![Daily journal](screenshots/day.webp) | ![Playbooks](screenshots/playbooks.webp) |
-| ![Market context](screenshots/market.webp) | ![P&L calendar](screenshots/calendar.png) |
+| ![Market context](screenshots/market.webp) | ![P&L calendar](screenshots/calendar.webp) |
 
-![Dashboard, light theme](screenshots/dashboard-light.png)
+![Dashboard, light theme](screenshots/dashboard-light.webp)
 
 *Screenshots show a demo account with sample trades.*
 
