@@ -12,12 +12,18 @@ trader's own free Gemini or Groq key.
 > **The source code is private.** This repository is a showcase: screenshots, features, stack
 > and architecture. A code walkthrough is available on request.
 
-![Dashboard](screenshots/dashboard-light.png)
+![Dashboard](screenshots/dashboard.webp)
 
 | | |
 |---|---|
-| ![Dashboard, dark theme](screenshots/dashboard-dark.png) | ![Analytics](screenshots/analytics.png) |
-| ![Trade journal](screenshots/journal.png) | ![P&L calendar](screenshots/calendar.png) |
+| ![Trades](screenshots/journal.webp) | ![Trade details](screenshots/trade-drawer.webp) |
+| ![Reports](screenshots/reports-overview.webp) | ![Pattern detection](screenshots/patterns.webp) |
+| ![Daily journal](screenshots/day.webp) | ![Playbooks](screenshots/playbooks.webp) |
+| ![Market context](screenshots/market.webp) | ![P&L calendar](screenshots/calendar.png) |
+
+![Dashboard, light theme](screenshots/dashboard-light.png)
+
+*Screenshots show a demo account with sample trades.*
 
 ## Features
 
